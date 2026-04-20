@@ -1,10 +1,14 @@
 package com.healthrx.hiring.model;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+public class GenerateWebhookResponse {
+    public String webhook;
+    public String accessToken;
 
-@JsonIgnoreProperties(ignoreUnknown = true)
-public record GenerateWebhookResponse(
-        String webhook,
-        String accessToken
-) {
+    public GenerateWebhookResponse() {
+    }
+
+    public GenerateWebhookResponse(String webhook, String accessToken) {
+        this.webhook = webhook;
+        this.accessToken = accessToken;
+    }
 }

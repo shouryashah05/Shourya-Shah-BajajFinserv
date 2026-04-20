@@ -1,11 +1,16 @@
 package com.healthrx.hiring.model;
 
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
+public class GenerateWebhookRequest {
+    public String name;
+    public String regNo;
+    public String email;
 
-public record GenerateWebhookRequest(
-        @NotBlank String name,
-        @NotBlank String regNo,
-        @NotBlank @Email String email
-) {
+    public GenerateWebhookRequest(String name, String regNo, String email) {
+        this.name = name;
+        this.regNo = regNo;
+        this.email = email;
+    }
+
+    public GenerateWebhookRequest() {
+    }
 }

@@ -1,4 +1,12 @@
 package com.healthrx.hiring.model;
 
-public record SubmitSolutionRequest(String finalQuery) {
+public class SubmitSolutionRequest {
+    public String finalQuery;
+
+    public SubmitSolutionRequest(String finalQuery) {
+        this.finalQuery = finalQuery;
+    }
+
+    public SubmitSolutionRequest() {
+    }
 }
